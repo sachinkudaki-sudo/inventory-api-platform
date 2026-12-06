@@ -18,9 +18,11 @@ def create_app(config=None):
 
     db.init_app(app)
 
+    from .docs import docs_bp
     from .routes import bp
 
     app.register_blueprint(bp)
+    app.register_blueprint(docs_bp)
 
     @app.errorhandler(404)
     def not_found(_):
