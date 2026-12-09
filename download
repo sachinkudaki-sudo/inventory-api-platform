@@ -1,7 +1,10 @@
+venv/
+.venv/
+.git/
+.github/
 __pycache__/
 *.pyc
 .env
-venv/
-.venv/
 *.db
 .pytest_cache/
+k8s/
